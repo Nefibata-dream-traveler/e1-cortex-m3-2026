@@ -1,0 +1,8 @@
+.venv/
+.local.json
+models/*/
+models/*.zip
+runtime/
+__pycache__/
+*.pyc
+*.partial

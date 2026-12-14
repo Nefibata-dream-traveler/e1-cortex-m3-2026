@@ -1,0 +1,16 @@
+[
+  {"id":"hello","phrase":"नमस्ते","aliases":["नमस्कार"],"description":"问候"},
+  {"id":"time","phrase":"समय बताओ","aliases":["टाइम बताओ"],"description":"查询本地时间"},
+  {"id":"date","phrase":"तारीख बताओ","aliases":["आज की तारीख बताओ"],"description":"查询本地日期"},
+  {"id":"volume_up","phrase":"आवाज बढ़ाओ","aliases":["आवाज़ बढ़ाओ"],"description":"提高回复音量"},
+  {"id":"volume_down","phrase":"आवाज कम करो","aliases":["आवाज़ कम करो"],"description":"降低回复音量"},
+  {"id":"mute","phrase":"आवाज बंद करो","aliases":[],"description":"静音回复"},
+  {"id":"unmute","phrase":"आवाज चालू करो","aliases":[],"description":"取消静音"},
+  {"id":"light_on","phrase":"लाइट चालू करो","aliases":[],"description":"打开模拟灯"},
+  {"id":"light_off","phrase":"लाइट बंद करो","aliases":[],"description":"关闭模拟灯"},
+  {"id":"fan_on","phrase":"पंखा चालू करो","aliases":[],"description":"打开模拟风扇"},
+  {"id":"fan_off","phrase":"पंखा बंद करो","aliases":[],"description":"关闭模拟风扇"},
+  {"id":"status","phrase":"स्थिति बताओ","aliases":[],"description":"查询设备状态"},
+  {"id":"help","phrase":"मदद करो","aliases":[],"description":"朗读帮助"},
+  {"id":"exit","phrase":"बाहर निकलो","aliases":[],"description":"结束本地监听"}
+]
