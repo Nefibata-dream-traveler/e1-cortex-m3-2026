@@ -1,0 +1,21 @@
+name: Build and verify Cortex-M3 firmware
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  qemu:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GNU Arm and QEMU
+        run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi binutils-arm-none-eabi qemu-system-arm make
+      - name: Compile and exercise real QEMU runs
+        run: make test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: elf-and-uart-evidence
+          path: |
+            build/firmware.elf
+            build/firmware.map
+            results/
