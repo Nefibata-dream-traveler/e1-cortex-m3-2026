@@ -6,7 +6,7 @@
 
 ## 演示与实测
 
-演示素材生成后见 [带输入语音与实际回复的演示视频](demo/hindi-assistant.mp4) 和 [完整会话记录](demo/session.json)。视频是实际离线运行的遥测回放，输入为标注的合成印地语音频，不冒充真人麦克风录制或桌面录屏。
+见约 46 秒的 [带输入语音与实际回复的演示视频](demo/hindi-assistant.mp4) 和 [完整会话记录](demo/session.json)。视频是实际离线运行的遥测回放，输入为标注的合成印地语音频，不冒充真人麦克风录制或桌面录屏。
 
 ![离线助手实际会话回放](demo/preview.gif)
 
@@ -105,6 +105,10 @@ python scripts/benchmark.py --realtime --profile calibration --output results/re
 
 [E2 GitHub Actions](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026/actions/workflows/e2-offline.yml) 在显式安装依赖和模型后，将整个验证进程及 TTS 子进程放进无外部网络的 Linux 网络命名空间。远程验证结果以实际 Actions 记录为准，本地 Windows 记录没有冒称完成操作系统级断网测试。
 
+首次远程断网验证已[实际通过](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026/actions/runs/49268180278)。其中安装器校验模型，实际语音测试在隔离网络内运行；之后的每次提交以工作流页面为准。
+
+下载自该次 GitHub Actions 的[原始 Linux 验证产物](results/linux-offline-verification.json)也保存在仓库中：24 个声学与集成用例、四项逻辑测试通过，`os_network_namespace_verified=true`，Python 网络调用为零。[CI 来源记录](results/ci-offline.json)注明对应提交，区别于本地 Windows 的验证文件。
+
 ## 文件与资料
 
 - [架构与部署](docs/ARCHITECTURE.md)：线程、流式端点、隐私、状态与树莓派配置。
@@ -114,6 +118,8 @@ python scripts/benchmark.py --realtime --profile calibration --output results/re
 - `tests/fixtures/`：实际合成音频及清晰标注的生成参数。
 - `models/manifest.json`：官方模型来源、许可证与下载文件校验值；模型目录不提交到 Git。
 - `demo/`：实际会话、回复 WAV、MP4 和 GIF。材料生成脚本在 `scripts/`。
+
+重新制作演示时，安装可选 `requirements-authoring.txt`、本地 FFmpeg 以及 Devanagari 字体，设置 eSpeak 路径后先运行 `scripts/record_demo.py`，再运行 `scripts/render_demo.py --work /path/to/scratch`。视频字幕通过 HarfBuzz/FreeType 或 libraqm 完成组合字排版，不逐个码点绘制印地语。
 
 原题：[Arm Developer Labs PS1](https://arm-education.github.io/Arm-Developer-Labs/Challenge_Page.html)。模型：[Vosk Hindi small 0.22](https://alphacephei.com/vosk/models)，Apache-2.0。语音合成：[eSpeak NG](https://github.com/espeak-ng/espeak-ng)，遵循其自身开源许可证；本仓库未捆绑外部工具二进制。
 

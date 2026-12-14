@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-12-14T10:47:42.899019+00:00",
+  "system": "Windows",
+  "machine": "AMD64",
+  "python": "3.11.5",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "espeak": "eSpeak NG text-to-speech: 1.52.0",
+  "packages": {
+    "vosk": "0.3.45",
+    "sounddevice": "0.5.3",
+    "numpy": "2.2.6",
+    "psutil": "7.0.0"
+  },
+  "model_archive_sha256": "7c50a10866889f0ac21d912c20537a055a597ed09fc1d3e5bcd798f9f0017e48",
+  "expanded_model_bytes": 82084166,
+  "audio_capabilities": {
+    "input_16khz_mono_pcm16_supported": true,
+    "output_22050hz_mono_float32_supported": true,
+    "microphone_recording_performed": false,
+    "speaker_playback_performed": false
+  },
+  "hardware_scope": "PC simulation. Capability queries do not constitute a human microphone or speaker loopback test."
+}

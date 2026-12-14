@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-14T10:38:53.894201+00:00",
+  "created_utc": "2026-12-14T10:51:41.469361+00:00",
   "all_passed": true,
   "acoustic_and_integration_cases": [
     {
@@ -14,7 +14,7 @@
       "passed": true,
       "transcript": "समय बताओ",
       "intent": "time",
-      "reply_wav_bytes": 132994
+      "reply_wav_bytes": 136560
     },
     {
       "case": "calibration-date.wav",

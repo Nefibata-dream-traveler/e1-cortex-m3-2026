@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import io
 import json
+from functools import lru_cache
 from pathlib import Path
 import shutil
 import subprocess
@@ -41,6 +42,45 @@ def main():
     regular=ImageFont.truetype(fontpath,27)
     heading=ImageFont.truetype(fontpath,38)
     small=ImageFont.truetype(fontpath,20)
+    shaped_with='Pillow libraqm'
+    text_shaper=None
+    if not features.check_feature('raqm'):
+        # Standard Windows Pillow lacks libraqm. Shape Devanagari explicitly;
+        # drawing code points separately would break conjuncts and vowel order.
+        import freetype
+        import uharfbuzz as hb
+        hbface=hb.Face(Path(fontpath).read_bytes())
+        @lru_cache(maxsize=8)
+        def shaping_font(size):
+            font=hb.Font(hbface)
+            font.scale=(size*64,size*64)
+            hb.ot_font_set_funcs(font)
+            face=freetype.Face(fontpath)
+            face.set_pixel_sizes(0,size)
+            return font,face
+        def text_shaper(image,position,text,pillow_font,fill):
+            font,face=shaping_font(pillow_font.size)
+            buf=hb.Buffer()
+            buf.add_str(text)
+            buf.direction='ltr'
+            buf.script='deva'
+            buf.language='hi'
+            hb.shape(font,buf)
+            x,y=position
+            baseline=y+face.size.ascender/64
+            for info,pos in zip(buf.glyph_infos,buf.glyph_positions):
+                face.load_glyph(info.codepoint,freetype.FT_LOAD_RENDER)
+                glyph=face.glyph
+                bitmap=glyph.bitmap
+                if bitmap.width and bitmap.rows:
+                    mask=Image.frombytes('L',(bitmap.width,bitmap.rows),bytes(bitmap.buffer),
+                                         'raw','L',abs(bitmap.pitch),1)
+                    point=(round(x+pos.x_offset/64+glyph.bitmap_left),
+                           round(baseline-pos.y_offset/64-glyph.bitmap_top))
+                    image.paste(Image.new('RGB',mask.size,fill),point,mask)
+                x+=pos.x_advance/64
+            return x
+        shaped_with='HarfBuzz + FreeType'
     output=ROOT/'demo'
     session=json.loads((output/'session.json').read_text(encoding='utf-8'))
     audio=bytearray()
@@ -73,12 +113,17 @@ def main():
         for word in text.split():
             proposal=(line+' '+word).strip()
             if draw.textlength(proposal,font=font)>width and line:
-                draw.text((x,y),line,font=font,fill=color)
+                write(draw,(x,y),line,font,color)
                 y+=43
                 line=word
             else:line=proposal
-        draw.text((x,y),line,font=font,fill=color)
+        write(draw,(x,y),line,font,color)
         return y+43
+    def write(draw,position,text,font,color):
+        if text_shaper and any('\u0900'<=c<='\u097f' for c in text):
+            text_shaper(draw._image,position,text,font,color)
+        else:
+            draw.text(position,text,font=font,fill=color)
     def frame_for(phase,step):
         im=Image.new('RGB',(WIDTH,HEIGHT),'#101820')
         d=ImageDraw.Draw(im)
@@ -93,7 +138,7 @@ def main():
             d.text((49,218),captions[phase],font=small,fill=color)
             wrapped(d,step['input_text'],48,263,heading,1140,'#FFFFFF')
             if phase=='reply':
-                d.text((49,331),'Recognized: '+(result['transcript'] or '(rejected)'),font=regular,fill='#A7C9DF')
+                write(d,(49,331),'Recognized: '+(result['transcript'] or '(rejected)'),regular,'#A7C9DF')
                 wrapped(d,result['reply'],48,383,regular,1140,'#8FE2B0')
                 intent=result['intent'] or 'REJECTED - NO ACTION'
                 delay=result['timing']['response_after_speech_end_ms']
@@ -146,7 +191,7 @@ def main():
     (output/'media.json').write_text(json.dumps({'video':movie.name,'width':WIDTH,'height':HEIGHT,
         'fps':FPS,'duration_s':sum(s[0] for s in scenes)/FPS,'audio_hz':16000,
         'video_sha256':hashlib.sha256(movie.read_bytes()).hexdigest(),
-        'provenance':session['provenance'],'pillow_raqm':features.check_feature('raqm')},indent=2)+'\n',encoding='utf-8')
+        'provenance':session['provenance'],'indic_shaping_backend':shaped_with},indent=2)+'\n',encoding='utf-8')
     print(f'Created {movie.name}: {movie.stat().st_size} bytes; duration {sum(s[0] for s in scenes)/FPS:.1f}s')
 
 if __name__=='__main__':

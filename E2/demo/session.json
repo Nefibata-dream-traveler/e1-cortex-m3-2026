@@ -1,0 +1,342 @@
+{
+  "created_utc": "2026-12-14T10:45:36.095258+00:00",
+  "model_load_ms": 406.683,
+  "provenance": "Actual paced offline processing of synthetic Hindi WAV inputs; telemetry replay video, not a microphone recording or screen capture",
+  "simulated_appliances": true,
+  "espeak": "eSpeak NG text-to-speech: 1.52.0",
+  "steps": [
+    {
+      "name": "hello",
+      "input_file": "../tests/fixtures/calibration-hello.wav",
+      "input_text": "नमस्ते",
+      "input_ms": 889.375,
+      "input_sha256": "be438bd27226520e688a1e5958593aad9017e509fc1e6cca3bbacd149a74efae",
+      "reply_file": "replies/00-hello.wav",
+      "reply_sha256": "49430c8acae864ea8f4a632ad22ceb8a1d84fe1d9096116695b65e2076a9a7cc",
+      "actual_result": {
+        "transcript": "नमस्ते",
+        "confidence": 1.0,
+        "intent": "hello",
+        "reply": "नमस्ते। मैं आपकी मदद के लिए तैयार हूँ।",
+        "state": {
+          "light": false,
+          "fan": false,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1100.0,
+        "voiced_ms": 600.0,
+        "timing": {
+          "recognizer_init_ms": 1.061,
+          "asr_compute_ms": 23.568,
+          "tts_ms": 72.344,
+          "total_wall_ms": 1180.769,
+          "processing_ms": 97.03,
+          "response_after_speech_end_ms": 579.708,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "light_on",
+      "input_file": "../tests/fixtures/calibration-light_on.wav",
+      "input_text": "लाइट चालू करो",
+      "input_ms": 1430.3125,
+      "input_sha256": "77469cdffe7e3cb325d5b269fd617d3c613dce33c3d34a7a3f8b450df086d7d4",
+      "reply_file": "replies/01-light_on.wav",
+      "reply_sha256": "612c26536746bc2a2c2970706fa165d7ffca316add1be4397e5c83a3a6f6ddb0",
+      "actual_result": {
+        "transcript": "लाइट चालू",
+        "confidence": 1.0,
+        "intent": "light_on",
+        "reply": "लाइट चालू है।",
+        "state": {
+          "light": true,
+          "fan": false,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1600.0,
+        "voiced_ms": 1100.0,
+        "timing": {
+          "recognizer_init_ms": 0.861,
+          "asr_compute_ms": 33.366,
+          "tts_ms": 67.008,
+          "total_wall_ms": 1674.84,
+          "processing_ms": 101.269,
+          "response_after_speech_end_ms": 573.979,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "fan_on",
+      "input_file": "../tests/fixtures/calibration-fan_on.wav",
+      "input_text": "पंखा चालू करो",
+      "input_ms": 1584.875,
+      "input_sha256": "6dd05fe21deb6991d8a62cd4e8a31470a4f650912204a0a727e19ec098cc2c57",
+      "reply_file": "replies/02-fan_on.wav",
+      "reply_sha256": "953c2f39ad04ff4fdee61adb120ad1d5ce0564f97e583f7db4cd7ddf3eac9fe4",
+      "actual_result": {
+        "transcript": "पंखा चालू",
+        "confidence": 1.0,
+        "intent": "fan_on",
+        "reply": "पंखा चालू है।",
+        "state": {
+          "light": true,
+          "fan": true,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1800.0,
+        "voiced_ms": 1300.0,
+        "timing": {
+          "recognizer_init_ms": 0.818,
+          "asr_compute_ms": 37.694,
+          "tts_ms": 67.834,
+          "total_wall_ms": 1875.35,
+          "processing_ms": 106.374,
+          "response_after_speech_end_ms": 574.532,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "status",
+      "input_file": "../tests/fixtures/calibration-status.wav",
+      "input_text": "स्थिति बताओ",
+      "input_ms": 1094.8125,
+      "input_sha256": "8f96c78f15a0d71203736e41e385c36800c1e39dd4cd0a75e12e41b1505b340a",
+      "reply_file": "replies/03-status.wav",
+      "reply_sha256": "48d63989a5330d2ad1b690048146d7399bef28239829b4567dddb86b03eb4be1",
+      "actual_result": {
+        "transcript": "स्थिति बताओ",
+        "confidence": 1.0,
+        "intent": "status",
+        "reply": "लाइट चालू है। पंखा चालू है।",
+        "state": {
+          "light": true,
+          "fan": true,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1300.0,
+        "voiced_ms": 800.0,
+        "timing": {
+          "recognizer_init_ms": 0.794,
+          "asr_compute_ms": 27.553,
+          "tts_ms": 68.513,
+          "total_wall_ms": 1376.495,
+          "processing_ms": 96.89,
+          "response_after_speech_end_ms": 575.701,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "negative-speech-0",
+      "input_file": "../tests/fixtures/negative-speech-0.wav",
+      "input_text": "मौसम कैसा है",
+      "input_ms": 1443.375,
+      "input_sha256": "a29b91bc7bff7f30e02191d95e8aef465c888aaf9fff5324ed8572de62116bd7",
+      "reply_file": "replies/04-negative-speech-0.wav",
+      "reply_sha256": "4a98c0b880f92dc0912ee897109b685a186141f09ea66afd6347908b825bb0de",
+      "actual_result": {
+        "transcript": "",
+        "confidence": 0.0,
+        "intent": null,
+        "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+        "state": {
+          "light": true,
+          "fan": true,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": false,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1700.0,
+        "voiced_ms": 1200.0,
+        "timing": {
+          "recognizer_init_ms": 0.807,
+          "asr_compute_ms": 34.924,
+          "tts_ms": 66.592,
+          "total_wall_ms": 1773.334,
+          "processing_ms": 102.355,
+          "response_after_speech_end_ms": 572.527,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "light_off",
+      "input_file": "../tests/fixtures/calibration-light_off.wav",
+      "input_text": "लाइट बंद करो",
+      "input_ms": 1337.9375,
+      "input_sha256": "d1cf441c270b80702131c15467096f4f558fa945da26ce7299427f2dc81a2c1e",
+      "reply_file": "replies/05-light_off.wav",
+      "reply_sha256": "6c8360a6dfa0a7c2af85375bf5b27a4e8522babbea0314c4441e83fa4883ff46",
+      "actual_result": {
+        "transcript": "लाइट बंद",
+        "confidence": 0.8499,
+        "intent": "light_off",
+        "reply": "लाइट बंद है।",
+        "state": {
+          "light": false,
+          "fan": true,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1600.0,
+        "voiced_ms": 1100.0,
+        "timing": {
+          "recognizer_init_ms": 0.819,
+          "asr_compute_ms": 36.174,
+          "tts_ms": 141.648,
+          "total_wall_ms": 1750.184,
+          "processing_ms": 178.673,
+          "response_after_speech_end_ms": 649.365,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "fan_off",
+      "input_file": "../tests/fixtures/calibration-fan_off.wav",
+      "input_text": "पंखा बंद करो",
+      "input_ms": 1504.3125,
+      "input_sha256": "41251e09036ab5e534a4e80bd3edd1cd5e226aa2a5b02569849bb1d5a694d43b",
+      "reply_file": "replies/06-fan_off.wav",
+      "reply_sha256": "1e6e8649aeb50c795df4c0cfd6a718dcfd6d0e638b178580f8a9dcb88b4ad808",
+      "actual_result": {
+        "transcript": "पंखा बंद",
+        "confidence": 1.0,
+        "intent": "fan_off",
+        "reply": "पंखा बंद है।",
+        "state": {
+          "light": false,
+          "fan": false,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1700.0,
+        "voiced_ms": 1200.0,
+        "timing": {
+          "recognizer_init_ms": 0.938,
+          "asr_compute_ms": 34.839,
+          "tts_ms": 70.201,
+          "total_wall_ms": 1775.779,
+          "processing_ms": 106.006,
+          "response_after_speech_end_ms": 574.84,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "time",
+      "input_file": "../tests/fixtures/calibration-time.wav",
+      "input_text": "समय बताओ",
+      "input_ms": 1157.1875,
+      "input_sha256": "ae82f578e31713df33264859271f56f743f6a18384ae665accd0dc0643e6d45d",
+      "reply_file": "replies/07-time.wav",
+      "reply_sha256": "9f4a49e8ddb5d07681f5e1d24b9ac1d3d107f84c0bd240cc7459990e469db2b8",
+      "actual_result": {
+        "transcript": "समय बताओ",
+        "confidence": 1.0,
+        "intent": "time",
+        "reply": "अभी समय 18 बजकर 45 मिनट है।",
+        "state": {
+          "light": false,
+          "fan": false,
+          "volume": 0.7,
+          "muted": false,
+          "running": true
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1400.0,
+        "voiced_ms": 900.0,
+        "timing": {
+          "recognizer_init_ms": 0.821,
+          "asr_compute_ms": 29.312,
+          "tts_ms": 71.987,
+          "total_wall_ms": 1480.498,
+          "processing_ms": 102.155,
+          "response_after_speech_end_ms": 579.677,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    },
+    {
+      "name": "exit",
+      "input_file": "../tests/fixtures/calibration-exit.wav",
+      "input_text": "बाहर निकलो",
+      "input_ms": 1116.4375,
+      "input_sha256": "723826effd7cd8c3062bee34df98d9ce1aaddbf29387cee14120498e17fc98ed",
+      "reply_file": "replies/08-exit.wav",
+      "reply_sha256": "fd043f162c77f43ec2179fbe5dfc24d71679ccf757394edc8d0c93fe795ca6ed",
+      "actual_result": {
+        "transcript": "बाहर निकलो",
+        "confidence": 0.9793,
+        "intent": "exit",
+        "reply": "धन्यवाद। अब मैं बंद हो रही हूँ।",
+        "state": {
+          "light": false,
+          "fan": false,
+          "volume": 0.7,
+          "muted": false,
+          "running": false
+        },
+        "simulated_appliances": true,
+        "action_executed": true,
+        "stop_reason": "silence_endpoint",
+        "source_ms": 1300.0,
+        "voiced_ms": 800.0,
+        "timing": {
+          "recognizer_init_ms": 0.832,
+          "asr_compute_ms": 29.52,
+          "tts_ms": 67.018,
+          "total_wall_ms": 1374.883,
+          "processing_ms": 97.397,
+          "response_after_speech_end_ms": 574.052,
+          "realtime_replay": true,
+          "clocked_source": false
+        }
+      }
+    }
+  ]
+}

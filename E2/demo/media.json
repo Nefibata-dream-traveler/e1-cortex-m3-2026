@@ -1,0 +1,11 @@
+{
+  "video": "hindi-assistant.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 15,
+  "duration_s": 45.86666666666667,
+  "audio_hz": 16000,
+  "video_sha256": "aed0445c050083c8cc880082b04927af16e8272d4fd1a44328014c8e25c304bd",
+  "provenance": "Actual paced offline processing of synthetic Hindi WAV inputs; telemetry replay video, not a microphone recording or screen capture",
+  "indic_shaping_backend": "HarfBuzz + FreeType"
+}

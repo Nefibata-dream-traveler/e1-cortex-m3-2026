@@ -1,6 +1,19 @@
-# Cortex M3 裸机环境检测
+# 实验室嵌入式技术考核
 
 公开仓库：[Nefibata-dream-traveler/e1-cortex-m3-2026](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026) · [远程构建与验证记录](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026/actions/workflows/verify.yml)
+
+本仓库包含两个独立题目，保留各自的源码、实际运行结果与开发提交记录：
+
+| 题目 | 项目入口 | 实测与演示 |
+|---|---|---|
+| E1 Cortex-M3 裸机环境检测 | 本页及根目录工程 | [两页报告](docs/report.pdf)、[UART GIF](assets/demo.gif) |
+| E2 印地语离线语音助手 | [E2 运行说明](E2/README.md) | [性能报告](E2/docs/PERFORMANCE.md)、[带音频演示](E2/demo/hindi-assistant.mp4) |
+
+E2 采用 Vosk 和 eSpeak NG，支持 14 条本地指令。标准合成语音 14/14 正确；含变声与噪声的 42 个正样本为 39/42，六个负样本全部拒绝。电脑实时回放的回复就绪 P95 约 575 ms；这不是树莓派或真人麦克风的实测指标。[E2 断网验证记录](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026/actions/workflows/e2-offline.yml)包含 Linux 网络命名空间中的实际 ASR 与 TTS 测试。
+
+![E2 实际离线会话回放](E2/demo/preview.gif)
+
+## E1 Cortex M3 裸机环境检测
 
 2026 年实验室技术考核 E1。目标为 QEMU `mps2-an385` 的 Cortex-M3：自行编写向量表、复位启动、链接脚本和 CMSDK UART 驱动，以 DWT 与 FPB 两项检查识别当前环境的模拟器特征，不使用 SDK、HAL、IDE 或 RTOS。
 

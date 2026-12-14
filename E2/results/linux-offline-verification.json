@@ -1,0 +1,168 @@
+{
+  "created_utc": "2026-12-14T10:47:40.072038+00:00",
+  "all_passed": true,
+  "acoustic_and_integration_cases": [
+    {
+      "case": "calibration-hello.wav",
+      "passed": true,
+      "transcript": "नमस्ते",
+      "intent": "hello",
+      "reply_wav_bytes": 148144
+    },
+    {
+      "case": "calibration-time.wav",
+      "passed": true,
+      "transcript": "समय बताओ",
+      "intent": "time",
+      "reply_wav_bytes": 132454
+    },
+    {
+      "case": "calibration-date.wav",
+      "passed": true,
+      "transcript": "तारीख बताओ",
+      "intent": "date",
+      "reply_wav_bytes": 174638
+    },
+    {
+      "case": "calibration-volume_up.wav",
+      "passed": true,
+      "transcript": "आवाज बढ़ाओ",
+      "intent": "volume_up",
+      "reply_wav_bytes": 89864
+    },
+    {
+      "case": "calibration-volume_down.wav",
+      "passed": true,
+      "transcript": "आवाज घटाओ",
+      "intent": "volume_down",
+      "reply_wav_bytes": 94530
+    },
+    {
+      "case": "calibration-mute.wav",
+      "passed": true,
+      "transcript": "शांत हो जाओ",
+      "intent": "mute",
+      "reply_wav_bytes": 94862
+    },
+    {
+      "case": "calibration-unmute.wav",
+      "passed": true,
+      "transcript": "वापस बोलो",
+      "intent": "unmute",
+      "reply_wav_bytes": 98822
+    },
+    {
+      "case": "calibration-light_on.wav",
+      "passed": true,
+      "transcript": "लाइट चालू",
+      "intent": "light_on",
+      "reply_wav_bytes": 64308
+    },
+    {
+      "case": "calibration-light_off.wav",
+      "passed": true,
+      "transcript": "लाइट बंद",
+      "intent": "light_off",
+      "reply_wav_bytes": 60618
+    },
+    {
+      "case": "calibration-fan_on.wav",
+      "passed": true,
+      "transcript": "पंखा चालू",
+      "intent": "fan_on",
+      "reply_wav_bytes": 71122
+    },
+    {
+      "case": "calibration-fan_off.wav",
+      "passed": true,
+      "transcript": "पंखा बंद",
+      "intent": "fan_off",
+      "reply_wav_bytes": 67992
+    },
+    {
+      "case": "calibration-status.wav",
+      "passed": true,
+      "transcript": "स्थिति बताओ",
+      "intent": "status",
+      "reply_wav_bytes": 119884
+    },
+    {
+      "case": "calibration-help.wav",
+      "passed": true,
+      "transcript": "मदद",
+      "intent": "help",
+      "reply_wav_bytes": 245030
+    },
+    {
+      "case": "calibration-exit.wav",
+      "passed": true,
+      "transcript": "बाहर निकलो",
+      "intent": "exit",
+      "reply_wav_bytes": 131088
+    },
+    {
+      "case": "negative-speech-0.wav",
+      "passed": true,
+      "transcript": "",
+      "intent": null,
+      "reply_wav_bytes": 145028
+    },
+    {
+      "case": "negative-speech-1.wav",
+      "passed": true,
+      "transcript": "जाओ",
+      "intent": null,
+      "reply_wav_bytes": 145028
+    },
+    {
+      "case": "negative-speech-2.wav",
+      "passed": true,
+      "transcript": "",
+      "intent": null,
+      "reply_wav_bytes": 145028
+    },
+    {
+      "case": "negative-speech-3.wav",
+      "passed": true,
+      "transcript": "",
+      "intent": null,
+      "reply_wav_bytes": 145028
+    },
+    {
+      "case": "negative-silence.wav",
+      "passed": true,
+      "transcript": "",
+      "intent": null,
+      "reply_wav_bytes": 0
+    },
+    {
+      "case": "negative-noise.wav",
+      "passed": true,
+      "transcript": "",
+      "intent": null,
+      "reply_wav_bytes": 145028
+    },
+    {
+      "case": "seven-command-stateful-audio-session",
+      "passed": true
+    },
+    {
+      "case": "asynchronous-overflow-discards-action",
+      "passed": true
+    },
+    {
+      "case": "eight-second-input-bound",
+      "passed": true
+    },
+    {
+      "case": "no-unsolicited-recordings-or-runtime-files",
+      "passed": true
+    }
+  ],
+  "logic_tests": 4,
+  "python_network_attempts": 0,
+  "os_network_namespace_verified": true,
+  "provenance": "Real local decoding of declared synthetic WAV files, not human microphone speech",
+  "platform": "linux",
+  "espeak": "eSpeak NG text-to-speech: 1.51"
+}
