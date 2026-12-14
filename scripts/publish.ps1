@@ -17,7 +17,7 @@ try {
     $env:GIT_TERMINAL_PROMPT = '0'
     $env:GCM_INTERACTIVE = 'never'
     $credentialText = "protocol=https`nhost=github.com`nusername=$Account`n`n"
-    $credentialLines = $credentialText | git credential fill 2>$null
+    $credentialLines = $credentialText | git -c credential.helper=manager credential fill 2>$null
     if ($LASTEXITCODE -ne 0) { throw 'No cached GitHub login for that account.' }
     $tokenLine = $credentialLines | Where-Object { $_.StartsWith('password=') } | Select-Object -First 1
     if (-not $tokenLine) { throw 'Credential Manager did not provide a credential.' }
@@ -30,7 +30,7 @@ try {
     $repository = Invoke-RestMethod -Method Post -Uri 'https://api.github.com/user/repos' -Headers $headers -ContentType 'application/json' -Body $body
     git remote add origin $repository.clone_url
     if ($LASTEXITCODE -ne 0) { throw 'Repository created, but remote setup failed.' }
-    git -c "credential.https://github.com.username=$Account" push -u origin main
+    git -c credential.helper=manager -c "credential.https://github.com.username=$Account" push -u origin main
     if ($LASTEXITCODE -ne 0) { throw 'Repository created, but push failed; review origin and retry.' }
     $public = Invoke-RestMethod -Uri "https://api.github.com/repos/$Account/$RepoName"
     if ($public.private) { throw 'Repository visibility check failed.' }
