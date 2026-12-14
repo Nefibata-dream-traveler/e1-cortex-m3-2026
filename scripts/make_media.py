@@ -47,6 +47,7 @@ def make_gif():
         frames.append(im)
     output = ROOT/'assets/demo.gif'
     output.parent.mkdir(exist_ok=True)
+    (ROOT/'assets/demo-source.json').write_text(json.dumps(capture, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     frames[0].save(output, save_all=True, append_images=frames[1:], duration=[700]+[170]*(len(frames)-2)+[3500], loop=0, optimize=True)
     print(f'GIF: {len(frames)} frames, {output.stat().st_size} bytes')
 

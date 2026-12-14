@@ -8,7 +8,7 @@
 
 ![真实 QEMU UART 输出的慢速回放](assets/demo.gif)
 
-动图由真实执行的 UART 日志逐行回放生成，为便于阅读放慢播放；不是桌面录屏，也没有手写或替换输出。原始读数、真实采集时间和对应 ELF 哈希见 [run.json](results/latest/run.json) 与 [uart.log](results/latest/uart.log)。生成脚本为 [make_media.py](scripts/make_media.py)。
+动图由真实执行的 UART 日志逐行回放生成，为便于阅读放慢播放；不是桌面录屏，也没有手写或替换输出。动图对应的全部原始行、真实采集时间和 ELF 哈希固定保存在 [demo-source.json](assets/demo-source.json)，最近一次运行见 [uart.log](results/latest/uart.log)。生成脚本为 [make_media.py](scripts/make_media.py)。
 
 ## 快速运行
 
@@ -118,6 +118,16 @@ flowchart TD
 使用 Codex（基于 GPT-6）辅助设计、编码、命令执行和文档整理；编译、运行与异常测试均实际执行。Git 保留开发时产生的阶段提交，没有回填历史时间或编造考生本人操作。首个提交保留 CPUID 基线，实现两项检测后再提交测试和证据。
 
 本工程采用 MIT 许可证。GNU Arm、QEMU、Make 等外部工具不包含在仓库内，各自遵循原许可证。
+
+## 发布到个人公开仓库
+
+本地仓库保留完整提交记录。确认账号与待发布内容后，可以使用已登录的 Git Credential Manager 创建新的个人公开仓库；脚本仅在内存中使用凭据，不打印或保存令牌，且不会覆盖已有仓库：
+
+```powershell
+.\scripts\publish.ps1 -Account '你的GitHub账号' -RepoName 'e1-cortex-m3-2026'
+```
+
+脚本的创建和推送操作会实际公开当前提交。提交网址前，应从未登录浏览器检查访问，并先补齐下面的三张截图。群内网址由考生本人发送。
 
 ## 真实 AI 交流截图
 

@@ -1,8 +1,8 @@
 {
-  "started_utc": "2026-12-14T09:40:13.190105+00:00",
+  "started_utc": "2026-12-14T09:50:32.773913+00:00",
   "qemu_version": "xPack QEMU emulator version 9.2.4",
   "command": [
-    "qemu-system-arm.exe",
+    "qemu-system-arm",
     "-M",
     "mps2-an385",
     "-cpu",
@@ -24,118 +24,118 @@
   ],
   "elf_sha256": "36a7ca83f7237320f861553864498ddf62f6964a0bb825e66ed2bba9d95eb0bd",
   "complete": true,
-  "elapsed_s": 0.078,
+  "elapsed_s": 0.438,
   "events": [
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "E1 Cortex-M3 bare-metal / mps2-an385"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DATA_COOKIE=0x13579BDF"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "BSS_COOKIE=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "STARTUP=PASS"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "SCB_CPUID=0x410FC231"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "CPUID_ONLY=INCONCLUSIVE (QEMU emulates a valid Cortex-M3 ID)"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "CONTROL=SYSTICK"
     },
     {
-      "elapsed_s": 0.047,
-      "line": "SYSTICK_BEFORE=0x00FFFE27"
+      "elapsed_s": 0.406,
+      "line": "SYSTICK_BEFORE=0x00FFFDE9"
     },
     {
-      "elapsed_s": 0.047,
-      "line": "SYSTICK_AFTER=0x00FFFAC1"
+      "elapsed_s": 0.406,
+      "line": "SYSTICK_AFTER=0x00FFFAD0"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "SYSTICK=PASS"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "CHECK1=DWT_CYCLE_COUNTER"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_CTRL_INITIAL=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_CTRL_ENABLED=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_NUMCOMP=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_NOCYCCNT=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_BEFORE=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_AFTER=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_DELTA=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "DWT_RESULT=EMULATOR_LIKE"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "CHECK2=FPB_CONTROL"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "FP_CTRL_INITIAL=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "FP_CTRL_TOGGLED=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "FP_CTRL_RESTORED=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "FP_NUM_CODE=0x00000000"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "FPB_RESULT=EMULATOR_LIKE"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "VERDICT=EMULATOR_LIKELY"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "LIMITATION=heuristic; debug-disabled silicon may resemble QEMU"
     },
     {
-      "elapsed_s": 0.047,
+      "elapsed_s": 0.406,
       "line": "E1_DONE"
     }
   ],
