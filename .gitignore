@@ -1,0 +1,10 @@
+.tools/
+__pycache__/
+*.pyc
+build/
+!build/.gitkeep
+*.tmp
+.env
+*.key
+*.pem
+credentials*
