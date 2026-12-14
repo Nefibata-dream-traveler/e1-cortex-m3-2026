@@ -1,0 +1,10 @@
+{
+  "name": "vosk-model-small-hi-0.22",
+  "url": "https://alphacephei.com/vosk/models/vosk-model-small-hi-0.22.zip",
+  "archive_size_bytes": 44458845,
+  "sha256": "7c50a10866889f0ac21d912c20537a055a597ed09fc1d3e5bcd798f9f0017e48",
+  "hash_provenance": "SHA-256 of the official HTTPS download verified during this project; not an upstream signature",
+  "license": "Apache-2.0",
+  "language": "Hindi",
+  "upstream_model_page": "https://alphacephei.com/vosk/models"
+}

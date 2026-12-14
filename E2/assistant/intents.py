@@ -32,5 +32,5 @@ class Intents:
     def grammar(self):
         # Keep spellings the acoustic model can emit; no edit-distance/fuzzy
         # matching that might turn a rejected utterance into an appliance action.
-        return sorted({normalize(c['phrase']) for c in self.commands} |
-                      {normalize(t) for c in self.commands for t in c['aliases']}) + ['[unk]']
+        return sorted({unicodedata.normalize('NFC',c['phrase']) for c in self.commands} |
+                      {unicodedata.normalize('NFC',t) for c in self.commands for t in c['aliases']}) + ['[unk]']

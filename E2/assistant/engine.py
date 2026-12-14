@@ -37,7 +37,7 @@ class Engine:
         recognizer.SetWords(True)
         return recognizer
 
-    def process(self, blocks, realtime=False):
+    def process(self, blocks, realtime=False, clocked_source=False):
         started = time.perf_counter()
         rec = self.recognizer()
         recognizer_ready = time.perf_counter()
@@ -81,10 +81,12 @@ class Engine:
         confidence = sum(word['conf'] for word in words)/len(words) if words else 0.0
         enough_speech = voiced_samples >= RATE*0.15
         intent = self.intents.parse(text, confidence) if enough_speech and stop_reason != 'listen_timeout' else None
+        if hasattr(blocks,'validate'):
+            blocks.validate() # Recheck asynchronous overflow before any state mutation.
         nlu_done = time.perf_counter()
         action = self.actions.execute(intent)
         tts_begin = time.perf_counter()
-        wav = self.tts.synthesize(action['reply'])
+        wav = self.tts.synthesize(action['reply']) if enough_speech else b''
         ready = time.perf_counter()
         # File replay has an exact source clock. Live blocks already arrive in
         # real time; start clock is when the microphone stream is opened.
@@ -100,8 +102,9 @@ class Engine:
                 'total_wall_ms': round((ready-started)*1000,3),
                 'processing_ms': round((recognizer_ready-started)*1000+asr_compute_ms+(ready-nlu_done)*1000,3),
                 'response_after_speech_end_ms': round(max(0.0,response_after_speech_end_ms),3)
-                    if response_after_speech_end_ms is not None and realtime else None,
+                    if response_after_speech_end_ms is not None and (realtime or clocked_source) else None,
                 'realtime_replay': realtime,
+                'clocked_source': clocked_source,
             },
         }
         return result, wav

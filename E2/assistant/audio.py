@@ -37,6 +37,8 @@ def rms(pcm):
     return float(np.sqrt(np.mean(x*x))/32768.0) if len(x) else 0.0
 
 def play_wav(data, gain=1.0, device=None):
+    if not data:
+        return
     import sounddevice as sd
     with wave.open(io.BytesIO(data), 'rb') as wav:
         samples = np.frombuffer(wav.readframes(wav.getnframes()), dtype='<i2').astype(np.float32)/32768.0

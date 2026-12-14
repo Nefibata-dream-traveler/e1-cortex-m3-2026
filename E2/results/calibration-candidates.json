@@ -1,0 +1,632 @@
+[
+  {
+    "phrase": "आवाज घटाओ",
+    "result": {
+      "transcript": "आवाज घटाओ",
+      "confidence": 0.7773,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1400.0,
+      "voiced_ms": 900.0,
+      "timing": {
+        "recognizer_init_ms": 1.245,
+        "asr_compute_ms": 27.008,
+        "tts_ms": 67.042,
+        "total_wall_ms": 95.737,
+        "processing_ms": 95.352,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "कम आवाज",
+    "result": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1200.0,
+      "voiced_ms": 700.0,
+      "timing": {
+        "recognizer_init_ms": 0.905,
+        "asr_compute_ms": 21.871,
+        "tts_ms": 69.142,
+        "total_wall_ms": 92.235,
+        "processing_ms": 91.955,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "धीमी आवाज",
+    "result": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.913,
+        "asr_compute_ms": 24.821,
+        "tts_ms": 67.14,
+        "total_wall_ms": 93.206,
+        "processing_ms": 92.907,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "धीरे बोलिए",
+    "result": {
+      "transcript": "बोलिए",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.925,
+        "asr_compute_ms": 25.61,
+        "tts_ms": 68.184,
+        "total_wall_ms": 95.062,
+        "processing_ms": 94.75,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "वॉल्यूम कम करो",
+    "result": {
+      "transcript": "वॉल्यूम कम",
+      "confidence": 0.9755,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1700.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.905,
+        "asr_compute_ms": 28.155,
+        "tts_ms": 66.478,
+        "total_wall_ms": 95.906,
+        "processing_ms": 95.568,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "वॉल्यूम कम",
+    "result": {
+      "transcript": "वॉल्यूम",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1200.0,
+      "voiced_ms": 700.0,
+      "timing": {
+        "recognizer_init_ms": 0.953,
+        "asr_compute_ms": 20.843,
+        "tts_ms": 66.748,
+        "total_wall_ms": 88.864,
+        "processing_ms": 88.575,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "शांत रहो",
+    "result": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.903,
+        "asr_compute_ms": 23.517,
+        "tts_ms": 66.403,
+        "total_wall_ms": 91.099,
+        "processing_ms": 90.855,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "चुप",
+    "result": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 900.0,
+      "voiced_ms": 400.0,
+      "timing": {
+        "recognizer_init_ms": 0.926,
+        "asr_compute_ms": 17.918,
+        "tts_ms": 67.645,
+        "total_wall_ms": 86.766,
+        "processing_ms": 86.523,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "आवाज बंद",
+    "result": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.905,
+        "asr_compute_ms": 23.119,
+        "tts_ms": 65.735,
+        "total_wall_ms": 90.048,
+        "processing_ms": 89.786,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "शांत हो जाओ",
+    "result": {
+      "transcript": "शांत हो जाओ",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1400.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.895,
+        "asr_compute_ms": 23.791,
+        "tts_ms": 65.548,
+        "total_wall_ms": 90.55,
+        "processing_ms": 90.262,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "मौन",
+    "result": {
+      "transcript": "मौन",
+      "confidence": 0.9477,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 900.0,
+      "voiced_ms": 400.0,
+      "timing": {
+        "recognizer_init_ms": 0.995,
+        "asr_compute_ms": 16.406,
+        "tts_ms": 66.311,
+        "total_wall_ms": 83.935,
+        "processing_ms": 83.738,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "बोलो",
+    "result": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1000.0,
+      "voiced_ms": 500.0,
+      "timing": {
+        "recognizer_init_ms": 0.907,
+        "asr_compute_ms": 20.35,
+        "tts_ms": 65.104,
+        "total_wall_ms": 86.596,
+        "processing_ms": 86.391,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "बोलना शुरू करो",
+    "result": {
+      "transcript": "बोलना शुरू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1800.0,
+      "voiced_ms": 1300.0,
+      "timing": {
+        "recognizer_init_ms": 0.89,
+        "asr_compute_ms": 32.504,
+        "tts_ms": 66.308,
+        "total_wall_ms": 100.089,
+        "processing_ms": 99.729,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "आवाज चालू",
+    "result": {
+      "transcript": "चालू",
+      "confidence": 0.7984,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1400.0,
+      "voiced_ms": 900.0,
+      "timing": {
+        "recognizer_init_ms": 0.905,
+        "asr_compute_ms": 24.972,
+        "tts_ms": 64.335,
+        "total_wall_ms": 90.542,
+        "processing_ms": 90.239,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "वापस बोलो",
+    "result": {
+      "transcript": "वापस बोलो",
+      "confidence": 0.9607,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1400.0,
+      "voiced_ms": 900.0,
+      "timing": {
+        "recognizer_init_ms": 0.894,
+        "asr_compute_ms": 24.291,
+        "tts_ms": 66.31,
+        "total_wall_ms": 91.819,
+        "processing_ms": 91.521,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "सुनाओ",
+    "result": {
+      "transcript": "सुनाओ",
+      "confidence": 0.9723,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1000.0,
+      "voiced_ms": 500.0,
+      "timing": {
+        "recognizer_init_ms": 0.899,
+        "asr_compute_ms": 19.374,
+        "tts_ms": 64.639,
+        "total_wall_ms": 85.156,
+        "processing_ms": 84.939,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "थोड़ा कम",
+    "result": {
+      "transcript": "थोड़ा",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1100.0,
+      "voiced_ms": 600.0,
+      "timing": {
+        "recognizer_init_ms": 1.234,
+        "asr_compute_ms": 19.907,
+        "tts_ms": 67.3,
+        "total_wall_ms": 88.744,
+        "processing_ms": 88.467,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "थोड़ा ज्यादा",
+    "result": {
+      "transcript": "थोड़ा ज्यादा",
+      "confidence": 0.6841,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.88,
+        "asr_compute_ms": 22.951,
+        "tts_ms": 65.988,
+        "total_wall_ms": 90.128,
+        "processing_ms": 89.846,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "कम करो",
+    "result": {
+      "transcript": "कम",
+      "confidence": 0.9506,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.896,
+        "asr_compute_ms": 24.114,
+        "tts_ms": 66.669,
+        "total_wall_ms": 92.012,
+        "processing_ms": 91.708,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "चालू करो",
+    "result": {
+      "transcript": "चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.888,
+        "asr_compute_ms": 23.042,
+        "tts_ms": 67.574,
+        "total_wall_ms": 91.796,
+        "processing_ms": 91.532,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "phrase": "बंद करो",
+    "result": {
+      "transcript": "बंद",
+      "confidence": 0.4026,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1200.0,
+      "voiced_ms": 700.0,
+      "timing": {
+        "recognizer_init_ms": 0.92,
+        "asr_compute_ms": 19.529,
+        "tts_ms": 65.465,
+        "total_wall_ms": 86.182,
+        "processing_ms": 85.943,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  }
+]

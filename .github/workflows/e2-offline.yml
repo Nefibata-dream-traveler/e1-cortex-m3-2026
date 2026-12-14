@@ -1,0 +1,38 @@
+name: E2 offline Hindi assistant
+on:
+  push:
+    paths: ['E2/**', '.github/workflows/e2-offline.yml']
+  pull_request:
+    paths: ['E2/**', '.github/workflows/e2-offline.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  speech:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: E2/requirements.txt
+      - name: Install local speech dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y espeak-ng libportaudio2
+          python -m pip install -r E2/requirements.txt
+      - name: Cache the verified Hindi model
+        uses: actions/cache@v4
+        with:
+          path: E2/models/vosk-model-small-hi-0.22
+          key: vosk-small-hi-022-7c50a10866889f0a
+      - name: Explicit installation of the local model
+        run: python E2/scripts/download_model.py
+      - name: Execute ASR and TTS without an external network
+        run: sudo unshare --net -- "$(command -v python)" E2/scripts/verify.py --offline-netns
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e2-offline-verification
+          path: E2/results/verification.json

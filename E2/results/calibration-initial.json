@@ -1,0 +1,828 @@
+[
+  {
+    "expected": "hello",
+    "phrase": "नमस्ते",
+    "pcm_ms": 889.375,
+    "initial": {
+      "transcript": "नमस्ते",
+      "confidence": 1.0,
+      "intent": "hello",
+      "reply": "नमस्ते। मैं आपकी मदद के लिए तैयार हूँ।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1100.0,
+      "voiced_ms": 600.0,
+      "timing": {
+        "recognizer_init_ms": 1.155,
+        "asr_compute_ms": 20.789,
+        "tts_ms": 72.574,
+        "total_wall_ms": 94.878,
+        "processing_ms": 94.578,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "नमस्ते",
+      "confidence": 1.0,
+      "intent": "hello",
+      "reply": "नमस्ते। मैं आपकी मदद के लिए तैयार हूँ।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1800.0,
+      "voiced_ms": 600.0,
+      "timing": {
+        "recognizer_init_ms": 0.81,
+        "asr_compute_ms": 29.911,
+        "tts_ms": 66.705,
+        "total_wall_ms": 97.855,
+        "processing_ms": 97.457,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "time",
+    "phrase": "समय बताओ",
+    "pcm_ms": 1157.1875,
+    "initial": {
+      "transcript": "समय बताओ",
+      "confidence": 1.0,
+      "intent": "time",
+      "reply": "अभी समय 18 बजकर 31 मिनट है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1400.0,
+      "voiced_ms": 900.0,
+      "timing": {
+        "recognizer_init_ms": 0.829,
+        "asr_compute_ms": 23.617,
+        "tts_ms": 66.925,
+        "total_wall_ms": 91.721,
+        "processing_ms": 91.404,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "समय बताओ",
+      "confidence": 1.0,
+      "intent": "time",
+      "reply": "अभी समय 18 बजकर 31 मिनट है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2100.0,
+      "voiced_ms": 900.0,
+      "timing": {
+        "recognizer_init_ms": 0.816,
+        "asr_compute_ms": 34.003,
+        "tts_ms": 66.855,
+        "total_wall_ms": 102.108,
+        "processing_ms": 101.703,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "date",
+    "phrase": "तारीख बताओ",
+    "pcm_ms": 1246.125,
+    "initial": {
+      "transcript": "तारीख बताओ",
+      "confidence": 1.0,
+      "intent": "date",
+      "reply": "आज की तारीख 14, 12, 2026 है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1500.0,
+      "voiced_ms": 1000.0,
+      "timing": {
+        "recognizer_init_ms": 0.83,
+        "asr_compute_ms": 25.958,
+        "tts_ms": 67.167,
+        "total_wall_ms": 94.323,
+        "processing_ms": 93.984,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "तारीख बताओ",
+      "confidence": 1.0,
+      "intent": "date",
+      "reply": "आज की तारीख 14, 12, 2026 है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.7,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2200.0,
+      "voiced_ms": 1000.0,
+      "timing": {
+        "recognizer_init_ms": 0.81,
+        "asr_compute_ms": 36.082,
+        "tts_ms": 67.319,
+        "total_wall_ms": 104.695,
+        "processing_ms": 104.243,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "volume_up",
+    "phrase": "आवाज बढ़ाओ",
+    "pcm_ms": 1256.625,
+    "initial": {
+      "transcript": "आवाज बढ़ाओ",
+      "confidence": 0.8234,
+      "intent": "volume_up",
+      "reply": "आवाज बढ़ा दी गई है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.8,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1500.0,
+      "voiced_ms": 1000.0,
+      "timing": {
+        "recognizer_init_ms": 0.853,
+        "asr_compute_ms": 25.973,
+        "tts_ms": 65.4,
+        "total_wall_ms": 92.562,
+        "processing_ms": 92.258,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "आवाज बढ़ाओ",
+      "confidence": 0.821,
+      "intent": "volume_up",
+      "reply": "आवाज बढ़ा दी गई है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2200.0,
+      "voiced_ms": 1000.0,
+      "timing": {
+        "recognizer_init_ms": 0.993,
+        "asr_compute_ms": 36.757,
+        "tts_ms": 66.773,
+        "total_wall_ms": 105.06,
+        "processing_ms": 104.557,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "volume_down",
+    "phrase": "आवाज कम करो",
+    "pcm_ms": 1448.1875,
+    "initial": {
+      "transcript": "कम",
+      "confidence": 0.8534,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1700.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.809,
+        "asr_compute_ms": 28.695,
+        "tts_ms": 66.802,
+        "total_wall_ms": 96.694,
+        "processing_ms": 96.332,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "कम",
+      "confidence": 0.8349,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2400.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.805,
+        "asr_compute_ms": 41.896,
+        "tts_ms": 66.068,
+        "total_wall_ms": 109.277,
+        "processing_ms": 108.798,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "mute",
+    "phrase": "आवाज बंद करो",
+    "pcm_ms": 1438.9375,
+    "initial": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1700.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.83,
+        "asr_compute_ms": 27.501,
+        "tts_ms": 66.324,
+        "total_wall_ms": 95.009,
+        "processing_ms": 94.683,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "",
+      "confidence": 0.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2400.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.803,
+        "asr_compute_ms": 40.629,
+        "tts_ms": 65.57,
+        "total_wall_ms": 107.477,
+        "processing_ms": 107.03,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "unmute",
+    "phrase": "आवाज चालू करो",
+    "pcm_ms": 1534.4375,
+    "initial": {
+      "transcript": "चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1700.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.8,
+        "asr_compute_ms": 26.673,
+        "tts_ms": 67.045,
+        "total_wall_ms": 94.856,
+        "processing_ms": 94.544,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2400.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.811,
+        "asr_compute_ms": 38.783,
+        "tts_ms": 68.743,
+        "total_wall_ms": 108.809,
+        "processing_ms": 108.363,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "light_on",
+    "phrase": "लाइट चालू करो",
+    "pcm_ms": 1430.3125,
+    "initial": {
+      "transcript": "लाइट चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1600.0,
+      "voiced_ms": 1100.0,
+      "timing": {
+        "recognizer_init_ms": 0.82,
+        "asr_compute_ms": 26.063,
+        "tts_ms": 68.9,
+        "total_wall_ms": 96.125,
+        "processing_ms": 95.81,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "लाइट चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2300.0,
+      "voiced_ms": 1100.0,
+      "timing": {
+        "recognizer_init_ms": 0.818,
+        "asr_compute_ms": 37.752,
+        "tts_ms": 66.163,
+        "total_wall_ms": 105.198,
+        "processing_ms": 104.76,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "light_off",
+    "phrase": "लाइट बंद करो",
+    "pcm_ms": 1337.9375,
+    "initial": {
+      "transcript": "लाइट बंद",
+      "confidence": 0.7894,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1600.0,
+      "voiced_ms": 1100.0,
+      "timing": {
+        "recognizer_init_ms": 0.821,
+        "asr_compute_ms": 24.712,
+        "tts_ms": 67.109,
+        "total_wall_ms": 93.03,
+        "processing_ms": 92.669,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "लाइट बंद",
+      "confidence": 0.784,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2300.0,
+      "voiced_ms": 1100.0,
+      "timing": {
+        "recognizer_init_ms": 0.792,
+        "asr_compute_ms": 38.377,
+        "tts_ms": 69.731,
+        "total_wall_ms": 109.511,
+        "processing_ms": 108.928,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "fan_on",
+    "phrase": "पंखा चालू करो",
+    "pcm_ms": 1584.875,
+    "initial": {
+      "transcript": "पंखा चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1800.0,
+      "voiced_ms": 1300.0,
+      "timing": {
+        "recognizer_init_ms": 0.8,
+        "asr_compute_ms": 35.218,
+        "tts_ms": 65.616,
+        "total_wall_ms": 102.179,
+        "processing_ms": 101.659,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "पंखा चालू",
+      "confidence": 1.0,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2500.0,
+      "voiced_ms": 1300.0,
+      "timing": {
+        "recognizer_init_ms": 0.852,
+        "asr_compute_ms": 41.313,
+        "tts_ms": 65.126,
+        "total_wall_ms": 108.044,
+        "processing_ms": 107.317,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "fan_off",
+    "phrase": "पंखा बंद करो",
+    "pcm_ms": 1504.3125,
+    "initial": {
+      "transcript": "पंखा बंद करो",
+      "confidence": 0.907,
+      "intent": "fan_off",
+      "reply": "पंखा बंद है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1700.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.82,
+        "asr_compute_ms": 27.832,
+        "tts_ms": 66.335,
+        "total_wall_ms": 95.523,
+        "processing_ms": 95.013,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "पंखा बंद करो",
+      "confidence": 0.8988,
+      "intent": "fan_off",
+      "reply": "पंखा बंद है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2400.0,
+      "voiced_ms": 1200.0,
+      "timing": {
+        "recognizer_init_ms": 0.856,
+        "asr_compute_ms": 46.663,
+        "tts_ms": 64.523,
+        "total_wall_ms": 112.988,
+        "processing_ms": 112.074,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "status",
+    "phrase": "स्थिति बताओ",
+    "pcm_ms": 1094.8125,
+    "initial": {
+      "transcript": "स्थिति बताओ",
+      "confidence": 1.0,
+      "intent": "status",
+      "reply": "लाइट बंद है। पंखा बंद है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.824,
+        "asr_compute_ms": 23.274,
+        "tts_ms": 65.246,
+        "total_wall_ms": 89.747,
+        "processing_ms": 89.371,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "स्थिति बताओ",
+      "confidence": 1.0,
+      "intent": "status",
+      "reply": "लाइट बंद है। पंखा बंद है।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2000.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.852,
+        "asr_compute_ms": 34.39,
+        "tts_ms": 66.23,
+        "total_wall_ms": 102.051,
+        "processing_ms": 101.505,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "help",
+    "phrase": "मदद करो",
+    "pcm_ms": 1117.875,
+    "initial": {
+      "transcript": "मदद",
+      "confidence": 0.9691,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.798,
+        "asr_compute_ms": 24.366,
+        "tts_ms": 66.323,
+        "total_wall_ms": 91.875,
+        "processing_ms": 91.514,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "मदद",
+      "confidence": 0.9676,
+      "intent": null,
+      "reply": "माफ कीजिए। कृपया मदद करो कहिए।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": true
+      },
+      "simulated_appliances": true,
+      "action_executed": false,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2000.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.855,
+        "asr_compute_ms": 35.102,
+        "tts_ms": 64.832,
+        "total_wall_ms": 101.36,
+        "processing_ms": 100.814,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  },
+  {
+    "expected": "exit",
+    "phrase": "बाहर निकलो",
+    "pcm_ms": 1116.4375,
+    "initial": {
+      "transcript": "बाहर निकलो",
+      "confidence": 0.9789,
+      "intent": "exit",
+      "reply": "धन्यवाद। अब मैं बंद हो रही हूँ।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": false
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 1300.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.816,
+        "asr_compute_ms": 23.683,
+        "tts_ms": 68.461,
+        "total_wall_ms": 93.361,
+        "processing_ms": 92.985,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    },
+    "extended_endpoint": {
+      "transcript": "बाहर निकलो",
+      "confidence": 0.9792,
+      "intent": "exit",
+      "reply": "धन्यवाद। अब मैं बंद हो रही हूँ।",
+      "state": {
+        "light": false,
+        "fan": false,
+        "volume": 0.9,
+        "muted": false,
+        "running": false
+      },
+      "simulated_appliances": true,
+      "action_executed": true,
+      "stop_reason": "silence_endpoint",
+      "source_ms": 2000.0,
+      "voiced_ms": 800.0,
+      "timing": {
+        "recognizer_init_ms": 0.841,
+        "asr_compute_ms": 39.09,
+        "tts_ms": 68.654,
+        "total_wall_ms": 109.331,
+        "processing_ms": 108.614,
+        "response_after_speech_end_ms": null,
+        "realtime_replay": false
+      }
+    }
+  }
+]
