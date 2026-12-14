@@ -1,5 +1,7 @@
 # Cortex M3 裸机环境检测
 
+公开仓库：[Nefibata-dream-traveler/e1-cortex-m3-2026](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026) · [远程构建与验证记录](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026/actions/workflows/verify.yml)
+
 2026 年实验室技术考核 E1。目标为 QEMU `mps2-an385` 的 Cortex-M3：自行编写向量表、复位启动、链接脚本和 CMSDK UART 驱动，以 DWT 与 FPB 两项检查识别当前环境的模拟器特征，不使用 SDK、HAL、IDE 或 RTOS。
 
 **已实际构建并在 QEMU 9.2.4 运行。** 默认计时、icount=0、icount=3 三种配置均输出 `EMULATOR_LIKELY`，另通过真实异常和无效镜像两项负向测试。硬件预期来自 Arm 文档，尚无实体芯片实测。检测为启发式：调试模块被裁剪或受限的芯片也可能呈现相似特征。
@@ -96,7 +98,7 @@ flowchart TD
 - 编译并运行注入 `UDF` 的负向固件，确认 CFSR=0x00010000、HFSR=0x40000000，运行器不会误报完成。
 - 实际加载无效镜像，确认失败不会被记为成功。
 
-本次 [verification.json](results/verification.json) 为五个真实 QEMU 用例的结果。GitHub Actions 配置会在上传后运行相同检查；没有将尚未运行的远程 CI 标为通过。
+本次 [verification.json](results/verification.json) 为五个真实 QEMU 用例的本地结果。GitHub Actions 在 Linux 上执行相同检查，各次实际远程结果见[构建与验证记录](https://github.com/Nefibata-dream-traveler/e1-cortex-m3-2026/actions/workflows/verify.yml)。
 
 ## 文件说明
 
@@ -121,7 +123,9 @@ flowchart TD
 
 ## 发布到个人公开仓库
 
-本地仓库保留完整提交记录。确认账号与待发布内容后，可以使用已登录的 Git Credential Manager 创建新的个人公开仓库；脚本仅在内存中使用凭据，不打印或保存令牌，且不会覆盖已有仓库：
+本项目已发布到上方个人公开仓库，并已通过无认证 HTTP 请求核对仓库页面和 GIF 均可访问，远程 GIF 的 Git 对象哈希与本地一致。本地仓库保留完整提交记录。
+
+以下辅助脚本用于将项目发布到其他新建仓库，已发布仓库无需再次运行。脚本使用已登录的 Git Credential Manager，仅在内存中使用凭据，不打印或保存令牌，且不会覆盖已有仓库：
 
 ```powershell
 .\scripts\publish.ps1 -Account '你的GitHub账号' -RepoName 'e1-cortex-m3-2026'
