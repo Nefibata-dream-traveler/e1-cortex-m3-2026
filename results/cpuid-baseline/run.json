@@ -1,0 +1,59 @@
+{
+  "started_utc": "2026-12-14T09:36:20.289283+00:00",
+  "qemu_version": "xPack QEMU emulator version 9.2.4",
+  "command": [
+    "qemu-system-arm.exe",
+    "-M",
+    "mps2-an385",
+    "-cpu",
+    "cortex-m3",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-serial",
+    "stdio",
+    "-semihosting-config",
+    "enable=off",
+    "-kernel",
+    "./work/cpuid-baseline.elf",
+    "-d",
+    "unimp,guest_errors",
+    "-D",
+    "outputs\\e1-cortex-m3\\results\\cpuid-baseline\\qemu-debug.log"
+  ],
+  "elf_sha256": "29241364900734de6dd97a3bb1ae0ab0fe3556a08755feadedebc157a09e2502",
+  "complete": true,
+  "elapsed_s": 0.094,
+  "events": [
+    {
+      "elapsed_s": 0.062,
+      "line": "E1 Cortex-M3 bare-metal / mps2-an385"
+    },
+    {
+      "elapsed_s": 0.062,
+      "line": "DATA_COOKIE=0x13579BDF"
+    },
+    {
+      "elapsed_s": 0.062,
+      "line": "BSS_COOKIE=0x00000000"
+    },
+    {
+      "elapsed_s": 0.062,
+      "line": "STARTUP=PASS"
+    },
+    {
+      "elapsed_s": 0.062,
+      "line": "SCB_CPUID=0x410FC231"
+    },
+    {
+      "elapsed_s": 0.062,
+      "line": "CPUID_ONLY=INCONCLUSIVE (QEMU emulates a valid Cortex-M3 ID)"
+    },
+    {
+      "elapsed_s": 0.062,
+      "line": "E1_DONE"
+    }
+  ],
+  "termination": "host terminated QEMU after UART completion marker"
+}

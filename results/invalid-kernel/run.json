@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-12-14T09:38:51.561614+00:00",
+  "qemu_version": "xPack QEMU emulator version 9.2.4",
+  "command": [
+    "qemu-system-arm.exe",
+    "-M",
+    "mps2-an385",
+    "-cpu",
+    "cortex-m3",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-serial",
+    "stdio",
+    "-semihosting-config",
+    "enable=off",
+    "-kernel",
+    "build/invalid.elf",
+    "-d",
+    "unimp,guest_errors",
+    "-D",
+    "results\\invalid-kernel\\qemu-debug.log"
+  ],
+  "elf_sha256": "286248c1d883538185d44495f0baee7b9600eef22df5e47c166dc6ef6965b03e",
+  "complete": false,
+  "elapsed_s": 0.313,
+  "events": [],
+  "termination": "fault, process exit, or timeout"
+}

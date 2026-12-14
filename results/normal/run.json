@@ -1,0 +1,143 @@
+{
+  "started_utc": "2026-12-14T09:38:50.939720+00:00",
+  "qemu_version": "xPack QEMU emulator version 9.2.4",
+  "command": [
+    "qemu-system-arm.exe",
+    "-M",
+    "mps2-an385",
+    "-cpu",
+    "cortex-m3",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-serial",
+    "stdio",
+    "-semihosting-config",
+    "enable=off",
+    "-kernel",
+    "build/firmware.elf",
+    "-d",
+    "unimp,guest_errors",
+    "-D",
+    "results\\normal\\qemu-debug.log"
+  ],
+  "elf_sha256": "36a7ca83f7237320f861553864498ddf62f6964a0bb825e66ed2bba9d95eb0bd",
+  "complete": true,
+  "elapsed_s": 0.063,
+  "events": [
+    {
+      "elapsed_s": 0.031,
+      "line": "E1 Cortex-M3 bare-metal / mps2-an385"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "DATA_COOKIE=0x13579BDF"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "BSS_COOKIE=0x00000000"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "STARTUP=PASS"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "SCB_CPUID=0x410FC231"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "CPUID_ONLY=INCONCLUSIVE (QEMU emulates a valid Cortex-M3 ID)"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "CONTROL=SYSTICK"
+    },
+    {
+      "elapsed_s": 0.031,
+      "line": "SYSTICK_BEFORE=0x00FFFBA5"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "SYSTICK_AFTER=0x00FFF25B"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "SYSTICK=PASS"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "CHECK1=DWT_CYCLE_COUNTER"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_CTRL_INITIAL=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_CTRL_ENABLED=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_NUMCOMP=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_NOCYCCNT=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_BEFORE=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_AFTER=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_DELTA=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DWT_RESULT=EMULATOR_LIKE"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "CHECK2=FPB_CONTROL"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "FP_CTRL_INITIAL=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "FP_CTRL_TOGGLED=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "FP_CTRL_RESTORED=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "FP_NUM_CODE=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "FPB_RESULT=EMULATOR_LIKE"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "VERDICT=EMULATOR_LIKELY"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "LIMITATION=heuristic; debug-disabled silicon may resemble QEMU"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "E1_DONE"
+    }
+  ],
+  "termination": "host terminated QEMU after UART completion marker"
+}

@@ -1,0 +1,16 @@
+{
+  "verified_date": "2026-12-14",
+  "gcc_version": "arm-none-eabi-gcc.exe (GNU Arm Embedded Toolchain 10.3-2021.10) 10.3.1 20210824 (release)",
+  "gcc_exe_sha256": "76aef3a90269c5dd0b2940f5cdf9b387e8ba114a3213c335ff4535665d4b29ac",
+  "qemu_version": "xPack QEMU emulator version 9.2.4",
+  "qemu_release_url": "https://github.com/xpack-dev-tools/qemu-arm-xpack/releases/tag/v9.2.4-1",
+  "qemu_archive_sha256": "f029d6549fabe5b0ddce07921832bb97a20f56d54b63c8f4d3d5e82c3c8eae33",
+  "qemu_official_digest": "sha256:f029d6549fabe5b0ddce07921832bb97a20f56d54b63c8f4d3d5e82c3c8eae33",
+  "qemu_digest_match": true,
+  "make_version": "GNU Make 4.4.1",
+  "make_exe_sha256": "368df1dcb3d768cda767809c21e4084c3398c9c9817f5819a8851e95782b44a5",
+  "host": "Windows x86_64",
+  "runtime_python_version": "Python 3.11.5",
+  "artifact_python_version": "3.12.14",
+  "hardware_tested": false
+}

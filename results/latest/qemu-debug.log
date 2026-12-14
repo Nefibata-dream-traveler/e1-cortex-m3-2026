@@ -1,0 +1,19 @@
+NVIC: Bad read offset 0xdfc
+NVIC: Bad write offset 0xdfc
+Read of unassigned area of PPB: offset 0x1000
+Read of unassigned area of PPB: offset 0x1004
+Write of unassigned area of PPB: offset 0x1000
+Write of unassigned area of PPB: offset 0x1004
+Write of unassigned area of PPB: offset 0x1000
+Read of unassigned area of PPB: offset 0x1000
+Read of unassigned area of PPB: offset 0x1004
+Read of unassigned area of PPB: offset 0x1004
+Write of unassigned area of PPB: offset 0x1000
+Write of unassigned area of PPB: offset 0x1004
+Write of unassigned area of PPB: offset 0x1000
+NVIC: Bad write offset 0xdfc
+Read of unassigned area of PPB: offset 0x2000
+Write of unassigned area of PPB: offset 0x2000
+Read of unassigned area of PPB: offset 0x2000
+Write of unassigned area of PPB: offset 0x2000
+Read of unassigned area of PPB: offset 0x2000

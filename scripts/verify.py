@@ -6,7 +6,6 @@ from pathlib import Path
 import re
 import struct
 import subprocess
-import sys
 
 from run_qemu import run
 
@@ -20,7 +19,6 @@ def inspect_elf(elf, cross):
     require(struct.unpack_from('<H', image, 18)[0] == 40, 'expected Arm machine ID')
     entry = struct.unpack_from('<I', image, 24)[0]
     require(entry & 1 == 1, 'reset entry must have Thumb bit')
-    table = subprocess.run([cross+'objdump', '-s', '-j', '.isr_vector', elf], capture_output=True, text=True, check=True).stdout
     # objcopy extracts exactly the loadable vector bytes rather than guessing
     # their file position from a particular linker version.
     vector = Path('build/vectors.bin')

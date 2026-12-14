@@ -1,0 +1,87 @@
+{
+  "elf": {
+    "initial_msp": "0x20400000",
+    "reset_vector": "0xc1",
+    "vector_bytes": 192,
+    "no_bkpt_or_svc": true,
+    "no_undefined_symbols": true,
+    "elf_sha256": "36a7ca83f7237320f861553864498ddf62f6964a0bb825e66ed2bba9d95eb0bd"
+  },
+  "cases": [
+    {
+      "name": "normal",
+      "passed": true,
+      "observed_registers": {
+        "DATA_COOKIE": "13579BDF",
+        "BSS_COOKIE": "00000000",
+        "SCB_CPUID": "410FC231",
+        "SYSTICK_BEFORE": "00FFFBA5",
+        "SYSTICK_AFTER": "00FFF25B",
+        "DWT_CTRL_INITIAL": "00000000",
+        "DWT_CTRL_ENABLED": "00000000",
+        "DWT_NUMCOMP": "00000000",
+        "DWT_NOCYCCNT": "00000000",
+        "DWT_BEFORE": "00000000",
+        "DWT_AFTER": "00000000",
+        "DWT_DELTA": "00000000",
+        "FP_CTRL_INITIAL": "00000000",
+        "FP_CTRL_TOGGLED": "00000000",
+        "FP_CTRL_RESTORED": "00000000",
+        "FP_NUM_CODE": "00000000"
+      }
+    },
+    {
+      "name": "icount0",
+      "passed": true,
+      "observed_registers": {
+        "DATA_COOKIE": "13579BDF",
+        "BSS_COOKIE": "00000000",
+        "SCB_CPUID": "410FC231",
+        "SYSTICK_BEFORE": "00FFFB34",
+        "SYSTICK_AFTER": "00FFF667",
+        "DWT_CTRL_INITIAL": "00000000",
+        "DWT_CTRL_ENABLED": "00000000",
+        "DWT_NUMCOMP": "00000000",
+        "DWT_NOCYCCNT": "00000000",
+        "DWT_BEFORE": "00000000",
+        "DWT_AFTER": "00000000",
+        "DWT_DELTA": "00000000",
+        "FP_CTRL_INITIAL": "00000000",
+        "FP_CTRL_TOGGLED": "00000000",
+        "FP_CTRL_RESTORED": "00000000",
+        "FP_NUM_CODE": "00000000"
+      }
+    },
+    {
+      "name": "icount3",
+      "passed": true,
+      "observed_registers": {
+        "DATA_COOKIE": "13579BDF",
+        "BSS_COOKIE": "00000000",
+        "SCB_CPUID": "410FC231",
+        "SYSTICK_BEFORE": "00FFD99A",
+        "SYSTICK_AFTER": "00FFB332",
+        "DWT_CTRL_INITIAL": "00000000",
+        "DWT_CTRL_ENABLED": "00000000",
+        "DWT_NUMCOMP": "00000000",
+        "DWT_NOCYCCNT": "00000000",
+        "DWT_BEFORE": "00000000",
+        "DWT_AFTER": "00000000",
+        "DWT_DELTA": "00000000",
+        "FP_CTRL_INITIAL": "00000000",
+        "FP_CTRL_TOGGLED": "00000000",
+        "FP_CTRL_RESTORED": "00000000",
+        "FP_NUM_CODE": "00000000"
+      }
+    },
+    {
+      "name": "undefined_instruction_fault",
+      "passed": true
+    },
+    {
+      "name": "invalid_kernel",
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

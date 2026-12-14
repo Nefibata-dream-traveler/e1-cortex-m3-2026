@@ -1,0 +1,63 @@
+{
+  "started_utc": "2026-12-14T09:38:51.490624+00:00",
+  "qemu_version": "xPack QEMU emulator version 9.2.4",
+  "command": [
+    "qemu-system-arm.exe",
+    "-M",
+    "mps2-an385",
+    "-cpu",
+    "cortex-m3",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-serial",
+    "stdio",
+    "-semihosting-config",
+    "enable=off",
+    "-kernel",
+    "build/fault.elf",
+    "-d",
+    "unimp,guest_errors",
+    "-D",
+    "results\\fault\\qemu-debug.log"
+  ],
+  "elf_sha256": "ae12540ed1f8c77dcf6505a7d6587962c17606948b1b47fc1baa9da7ae9322b9",
+  "complete": false,
+  "elapsed_s": 0.062,
+  "events": [
+    {
+      "elapsed_s": 0.047,
+      "line": "E1 Cortex-M3 bare-metal / mps2-an385"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "DATA_COOKIE=0x13579BDF"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "BSS_COOKIE=0x00000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "STARTUP=PASS"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "FAULT: unexpected exception"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "SCB_CFSR=0x00010000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "SCB_HFSR=0x40000000"
+    },
+    {
+      "elapsed_s": 0.047,
+      "line": "E1_FAULT"
+    }
+  ],
+  "termination": "fault, process exit, or timeout"
+}

@@ -6,7 +6,6 @@ the emulator process and terminates it after the complete serial message.
 import argparse
 import hashlib
 import json
-import os
 from pathlib import Path
 import queue
 import subprocess
